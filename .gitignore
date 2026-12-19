@@ -1,0 +1,36 @@
+# Build outputs & binaries
+dist/
+build/
+out/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.syso
+
+# Local config, logs & runtime data
+*.log
+*.ini
+*.db
+*.sqlite
+*.sqlite3
+config.local.*
+settings.json
+
+# Secrets & environment
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*.pem
+*.key
+
+# IDE & OS
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
