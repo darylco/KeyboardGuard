@@ -6,7 +6,7 @@
 - 需要管理员权限（禁用设备必须要），启动时会弹一次 UAC
 
 ## 使用
-1. 把 `dist\KeyboardGuard.exe` 拷到那台笔记本，**放到固定位置**（比如 `D:\Tools\KeyboardGuard.exe`）再运行。
+1. 从 [Releases](https://github.com/darylco/KeyboardGuard/releases) 下载 `KeyboardGuard.exe`（或自行编译），**放到固定位置**（比如 `D:\Tools\KeyboardGuard.exe`）再运行。
 2. 第一次打开会自动识别内置键盘（PS/2、ID 以 `ACPI\` 开头的那个）。识别不到或识别错了：在设备列表里**右键 →「设为内置键盘」**。
 3. 点「禁用内置键盘」/「恢复内置键盘」。PS/2 键盘一般**要重启才生效**，程序会记住"等待重启"的状态并问你要不要马上重启。
 4. 关闭窗口不会退出程序，它会留在托盘里。要退出就右键托盘图标 →「退出」。
@@ -49,3 +49,6 @@
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 用 Windows 自带的 .NET Framework 编译器 `csc.exe`，不需要装 Visual Studio。输出在 `dist\KeyboardGuard.exe`。
+
+## License
+本项目基于 [MIT License](LICENSE) 开源。
